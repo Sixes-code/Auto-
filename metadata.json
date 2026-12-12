@@ -1,0 +1,6 @@
+{
+  "name": "Auto-École 3D Bénin",
+  "description": "Simulateur 3D réaliste d'apprentissage du Code de la route béninois et d'architecture Unity C# pour Cotonou, Porto-Novo, Abomey-Calavi et Parakou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
